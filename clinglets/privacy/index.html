@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Clinglets privacy policy | Juraine Games</title>
+  <meta name="description" content="What Clinglets saves on your iPhone, how optional TestFlight reports work, and how to withdraw consent or request deletion.">
+  <link rel="canonical" href="https://juraine.github.io/clinglets/privacy/">
+  <meta property="og:url" content="https://juraine.github.io/clinglets/privacy/">
+  <meta property="og:site_name" content="Juraine Games">
+  <meta property="og:title" content="Clinglets privacy policy | Juraine Games">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="What Clinglets saves on your iPhone, how optional TestFlight reports work, and how to withdraw consent or request deletion.">
+  <link rel="icon" type="image/svg+xml" href="/assets/juraine.svg">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <span class="brand"><img src="/assets/juraine.svg" alt="" width="36" height="36">Juraine Games</span>
+    <nav aria-label="Clinglets"><a href="/clinglets/privacy/" aria-current="page">Privacy</a><a href="/clinglets/support/">Support</a></nav>
+  </header>
+  <main id="main" class="read">
+    <p class="eyebrow">Clinglets &nbsp; / &nbsp; iPhone</p>
+    <h1>Clinglets privacy policy</h1>
+    <p class="date">Applies to the Clinglets TestFlight beta and standard build · Updated <time datetime="2026-12-28">28 December 2026</time></p>
+    <p class="lead">You can play every round offline, without an account and without sharing gameplay. Optional recording starts off.</p>
+    <p>I’m Mehmet Fatih Uğur, the developer behind Juraine Games and the controller responsible for the processing described below. Contact me at <a href="mailto:juraine.games@gmail.com?subject=Clinglets%20privacy">juraine.games@gmail.com</a>.</p>
+    <div class="note">
+      <p><strong>TestFlight beta.</strong> Tap <strong>Decline</strong> to keep reports off. <strong>Record and send stats</strong> authorises recording and automatic delivery of new play data. The separate <strong>Also include my moves</strong> box starts unchecked. Select it before tapping <strong>Record and send stats + moves</strong> only if you also want to record and share those details.</p>
+      <p><strong>Standard build.</strong> The current non-beta version has no automatic sender. It supports optional local recording and sharing a file yourself. Clinglets is still in development.</p>
+      <p><a href="#stop">Stop recording</a> &nbsp;·&nbsp; <a href="#remove">Ask me to delete reports</a></p>
+    </div>
+    <h2>Your progress stays on your device</h2>
+    <p>The game saves your progress, current board, last undo and settings so you can resume. Device backups may include the save. Your phone also remembers whether you saw the invitation and what you chose. The game does not upload your save. Under the GDPR, the basis for essential local storage is the legitimate interest in providing a working game that remembers your choices (Article 6(1)(f)).</p>
+    <h2>Optional gameplay reports</h2>
+    <p>I rely on your consent for optional recording, sharing with me and analysing what you share (Article 6(1)(a) GDPR). Your choice has no effect on access to the game.</p>
+    <ul>
+      <li><strong>Statistics</strong> help me spot rounds that are too easy, hard or repetitive. They include rounds reached, starts, retries, first tries, replays, wins, losses, exits, incomplete attempts, pulls used and left, goals remaining, undo counts, active time, sessions and days relative to the first recorded day.</li>
+      <li><strong>Moves</strong> need separate consent. They add magnet choices, take-backs, positions, motion, board states, simulation steps and the game’s random state. I use these to replay decisions, check outcomes and improve simulated playtesters. The recorder takes no screenshots, video, audio or finger trails.</li>
+    </ul>
+    <p>Random session and attempt references let me match overlapping reports and compare play histories under local labels. Gameplay reports omit names, email addresses, advertising IDs, device IDs and exact calendar timestamps. Reports can still identify you through play patterns, overlapping records or how you share them. No advertising, sale of reports or third-party analytics SDK is involved.</p>
+    <h2>What happens on your iPhone</h2>
+    <p>In <strong>… → Beta data</strong>, <strong>Start recording stats</strong> records locally. You can separately choose <strong>Start move recording</strong>. Recording continues across launches. Active play timing pauses in menus, on result screens and in the background. Check the mode in settings. There is no recording label during play.</p>
+    <p>The app marks its private beta history folder for exclusion from backups. A starting calendar day and coarse time slot group sessions locally. The phone keeps up to 10 MiB of history, 1,000 attempts, 500 sessions and 128 events per attempt. Newer records replace older ones at count limits. The oldest move sequences go first at the size limit. Earlier data remains until you delete it, clear app storage or reach these limits.</p>
+    <h2>How TestFlight sharing works</h2>
+    <p>After you opt in, the app sends encrypted updates to private storage hosted by Supabase in Ireland. It queues offline changes and retries while running. Earlier local attempts are excluded, though round numbers, first-try status, sequence numbers, trim counts and relative days may reflect earlier play. I retrieve reports using authenticated access and review them on a Mac.</p>
+    <p>Each opt-in creates a new key pair. The private key, consent time, destination and delivery progress stay on your phone. The public verification key, signature, request time, revision, content fingerprint and mode accompany updates. The service uses these to verify submissions, link updates and avoid duplicates. It stores receipt and expiry times, revisions and fingerprints of the key and record references.</p>
+    <p>Supabase and its service providers process network details such as IP addresses and operational logs for delivery, security and abuse prevention. IP addresses are not added to gameplay reports. For security and rejecting unauthorised or repeated submissions, I rely on my legitimate interest in protecting the service and your choices (Article 6(1)(f) GDPR).</p>
+    <p>The app requests processing in Ireland. Routing, logs and support can involve other countries outside the European Economic Area, including the US. The <a href="https://supabase.com/legal/customer-resources/data-processing-addendum">Supabase data processing terms</a> describe safeguards including EU standard contractual clauses where applicable. You can ask me about the arrangements and how to obtain a copy of applicable safeguards.</p>
+    <h2 id="stop">Stop or change your choice</h2>
+    <p>Tap the three dots at the bottom left, then <strong>Beta data</strong>. You can withdraw consent at any time.</p>
+    <ul>
+      <li><strong>Stop automatic sharing</strong> cancels retries and keeps recording locally. A report in transit may still arrive.</li>
+      <li><strong>Stop move recording</strong> keeps local statistics. Changing recording mode ends automatic sharing.</li>
+      <li><strong>Stop recording</strong> stops both recording and sending. You can later choose <strong>Set up automatic sharing</strong> for future play in the beta.</li>
+      <li><strong>Delete beta data → Delete now</strong> stops both and clears local reports without losing progress. Retry if the game reports an error.</li>
+    </ul>
+    <p>These controls cannot recall copies already sent. Stopping on the phone does not notify me. To withdraw permission for further use of received reports, <a href="#remove">contact me</a>. Withdrawal does not change the lawfulness of processing before you withdrew.</p>
+    <h2>Sharing a file yourself</h2>
+    <p><strong>Share JSON</strong> opens the iOS share sheet with statistics only by default. Choose <strong>Include saved moves</strong> to add available detail. You choose the recipient or cancel. The app attempts to remove the temporary file after completion, cancellation or the next launch.</p>
+    <p>Your chosen service can reveal sender details, store, sync or transfer copies abroad under its own terms. Delete saved files separately and contact other recipients about their copies.</p>
+    <h2>How long reports are kept</h2>
+    <p>I keep voluntary reports and related notes for <strong>at most 90 days from first receipt</strong> and delete them earlier on request. Overlapping copies do not restart the clock. This includes copies sent manually.</p>
+    <p>Automatic sharing ends within 89 days per TestFlight opt-in. Cloud versions share one deadline, 89 days from the first upload reservation for that opt-in. Expired records leave the active view and cleanup runs hourly. Service interruptions can delay the cleanup job. Separate developer test builds stop sending after 23 hours and have a one-day cloud lifetime.</p>
+    <p>After early deletion a limited block record with a key fingerprint and expiry can remain until the original deadline. It contains no gameplay and prevents queued updates from restoring deleted reports. Infrastructure logs have separate provider retention rules.</p>
+    <h2 id="remove">Access, withdrawal and deletion requests</h2>
+    <p>Email <a href="mailto:juraine.games@gmail.com?subject=Clinglets%20privacy">juraine.games@gmail.com</a> or use <strong>Send Beta Feedback</strong> in TestFlight. If available, note the 12-character <strong>Sharing reference</strong> in <strong>… → Beta data</strong> before deleting local data or opting in again. It identifies the most recent opt-in even after stopping. It cannot open or delete a report.</p>
+    <p>For a manual file, an 8-character attempt reference helps. If you have no reference, tell me roughly when and how you shared. I may need to verify the request or may be unable to match a report. You don’t need to send your gameplay again.</p>
+    <p>Depending on the law that applies, you can ask for access, a copy, correction, erasure, restriction or portability. You can object to processing based on legitimate interests for reasons connected with your situation. You may complain to a data protection authority, including one where you live or work in the EU.</p>
+    <h2>TestFlight, support and changes</h2>
+    <p>Apple collects beta usage and crash data separately and shares information with me. I may receive invitation details, comments, device information and screenshots you submit. I use this feedback to troubleshoot and improve the beta, based on my legitimate interest in resolving faults (Article 6(1)(f) GDPR). I keep my own feedback copies only as needed for that work. The report deadline also applies to any linked notes. Apple’s data is outside the game’s controls and report deadlines. See <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">TestFlight &amp; Privacy</a>.</p>
+    <p>If you email me, I receive your email address, sender name, message and any attachments. Google processes email via Gmail and may process data outside the European Economic Area. I use messages to resolve problems under the same legitimate interest and to meet applicable legal obligations for privacy requests (Article 6(1)(c) GDPR). I keep correspondence only as needed for the request, follow-up and required legal records. The report deadline covers reports and related notes sent by email.</p>
+    <p>GitHub Pages hosts these pages. GitHub logs visitor IP addresses for security. I use hosting to provide and protect these pages (Article 6(1)(f) GDPR). These pages set no cookies and use no analytics scripts or tracking pixels. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a> for retention and international processing.</p>
+    <p>I’ll update this policy and its date when practices change and seek renewed consent where required.</p>
+  </main>
+  <footer class="wrap bottom">
+    <p>© 2026 Mehmet Fatih Uğur</p>
+    <div><a href="/clinglets/privacy/" aria-current="page">Privacy policy</a><a href="/clinglets/support/">Support</a><a href="/clinglets/support/#contact">Contact</a></div>
+  </footer>
+</body>
+</html>
